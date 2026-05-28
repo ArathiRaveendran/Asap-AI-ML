@@ -1,0 +1,10 @@
+# ML model files (too large for GitHub)
+rf_model.pkl
+scaler.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter / system files
+.ipynb_checkpoints/
